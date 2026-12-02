@@ -50,26 +50,26 @@
 	"dependencies": {
 		"@types/node": "~24.13.6",
 		"@types/yargs": "^17.0.35",
-		"es-check": "^9.8.1",
+		"es-check": "^9.9.1",
 		"execa": "^10.2.1",
 		"pkg-types": "^2.4.0",
 		"yargs": "^18.2.0"
 	},
 	"devDependencies": {
 		"@arethetypeswrong/core": "^0.18.5",
-		"@kitschpatrol/chagent": "^0.5.0",
-		"@kitschpatrol/shared-config": "^8.14.0",
-		"brewpub": "^0.5.0",
+		"@kitschpatrol/chagent": "^0.9.0",
+		"@kitschpatrol/shared-config": "^8.15.0",
+		"brewpub": "^0.5.2",
 		"bumpp": "^12.3.0",
-		"mdat-plugin-cli-help": "^3.4.1",
+		"mdat-plugin-cli-help": "^3.4.3",
 		"publint": "^0.3.25",
 		"shx": "^0.4.0",
-		"tsdown": "^0.23.4",
+		"tsdown": "^0.23.7",
 		"tslib": "^2.9.1",
 		"typescript": "~6.0.3",
-		"vitest": "^5.0.5"
+		"vitest": "^5.1.2"
 	},
-	"packageManager": "pnpm@12.23.0",
+	"packageManager": "pnpm@12.25.1",
 	"engines": {
 		"node": "^24.16.0 || >=26.3.0"
 	}
