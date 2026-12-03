@@ -7,6 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 (Node.js support requirements have sometimes increased in minor or patch releases.)
 
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [1.0.15] - 2026-12-02
+
+### Documentation
+
+- Clarify that `es-check-min` reports ES5 through ES13 / ES2022 and document the underlying `es-check` support for ES3 and editions newer than ES2022.
+- Update the contributing guide to describe the changelog tooling and simplify the guidance on unsolicited pull requests.
+
+### Maintenance
+
+- Raise the runtime dependency requirement for `es-check` from `^9.8.1` to `^9.9.1`.
+- Add a changelog covering previous releases and use chagent `^0.9.0` to draft new entries during releases.
+- Refresh shared-config, Brewpub, mdat-plugin-cli-help, tsdown, Vitest, and pnpm, and update dependency release-age exceptions.
+- Use shared-config defaults to exclude the changelog from CSpell and ESLint and suppress Knip's unused-dependency warning for chagent.
+- Allow pnpm to link the agent skill bundled with tsdown.
+- Refresh GitHub Actions for pnpm setup, repository metadata sync, dependency updates, release-note generation, and GitHub releases.
+
 ## [1.0.14] - 2026-11-01
 
 ### Maintenance
@@ -208,3 +226,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [1.0.12]: https://github.com/kitschpatrol/es-check-min/compare/v1.0.11...v1.0.12
 [1.0.13]: https://github.com/kitschpatrol/es-check-min/compare/v1.0.12...v1.0.13
 [1.0.14]: https://github.com/kitschpatrol/es-check-min/compare/v1.0.13...v1.0.14
+[1.0.15]: https://github.com/kitschpatrol/es-check-min/compare/v1.0.14...v1.0.15
