@@ -18,7 +18,7 @@ describe('version detection', () => {
 
 	beforeAll(async () => {
 		// Create temp directory
-		tempAssetPath = path.join(temporaryBase, `es-check-min-${Date.now().toString()}`)
+		tempAssetPath = path.join(temporaryBase, `es-check-min-${String(Date.now())}`)
 		await fs.mkdir(tempAssetPath, { recursive: true })
 
 		// Generate JavaScript test variations
