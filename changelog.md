@@ -9,6 +9,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [1.0.16] - 2027-01-01
+
+### Documentation
+
+- Update the contributing guide to explain that Brewpub publishes the Homebrew formula.
+
+### Maintenance
+
+- Raise the runtime dependency requirements for `es-check` from `^9.9.1` to `^9.10.0` and `yargs` from `^18.2.0` to `^18.2.1`.
+- Refresh shared-config, chagent, mdat-plugin-cli-help, tsdown, and pnpm.
+- Replace pnpm's deprecated `peerDependencyRules` configuration with a scoped `:peer` override for ESLint 10 compatibility with `eslint-plugin-jsx-a11y`.
+- Remove obsolete dependency release-age exceptions and the unused pnpm build approval for `unrs-resolver`.
+- Refresh GitHub Actions for Node.js setup, repository metadata sync, dependency updates, and release-note generation.
+- Use `git merge-base --is-ancestor` to verify that release tags are on the default branch before creating GitHub releases.
+- Update the MIT license copyright year to 2027.
+
 ## [1.0.15] - 2026-12-02
 
 ### Documentation
@@ -227,3 +243,4 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 [1.0.13]: https://github.com/kitschpatrol/es-check-min/compare/v1.0.12...v1.0.13
 [1.0.14]: https://github.com/kitschpatrol/es-check-min/compare/v1.0.13...v1.0.14
 [1.0.15]: https://github.com/kitschpatrol/es-check-min/compare/v1.0.14...v1.0.15
+[1.0.16]: https://github.com/kitschpatrol/es-check-min/compare/v1.0.15...v1.0.16
